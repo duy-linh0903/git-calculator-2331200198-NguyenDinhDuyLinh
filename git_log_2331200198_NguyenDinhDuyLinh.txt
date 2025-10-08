@@ -1,0 +1,38 @@
+commit c6c7bf924bcd62d23b63b4b6881cc390e48e2710
+Author: Nguyen Dinh Duy Linh <linh.nguyendinh.cit23@eiu.edu.vn>
+Date:   Wed Oct 8 19:47:39 2025 +0700
+
+    Revert "Refactor: Reorder operator keys"
+    
+    This reverts commit ef3815e703aa02a44a66dbaa45749dbc13674d39.
+
+commit c6cd2bdfaa60e92d0287fb3ddfdfc08faaaa0bc8
+Author: Nguyen Dinh Duy Linh <linh.nguyendinh.cit23@eiu.edu.vn>
+Date:   Wed Oct 8 19:46:28 2025 +0700
+
+    Build: Add .gitignore to ignore log files
+
+commit 0e5deddaff132fc852082120235bfeb13c842114
+Merge: ef3815e 91cf4f8
+Author: Nguyen Dinh Duy Linh <linh.nguyendinh.cit23@eiu.edu.vn>
+Date:   Wed Oct 8 19:45:10 2025 +0700
+
+    Merge branch 'feature-sqrt'
+
+commit ef3815e703aa02a44a66dbaa45749dbc13674d39
+Author: Nguyen Dinh Duy Linh <linh.nguyendinh.cit23@eiu.edu.vn>
+Date:   Wed Oct 8 19:44:12 2025 +0700
+
+    Refactor: Reorder operator keys
+
+commit 91cf4f8adb3032e00228cb7ac5bbe018083d5569
+Author: Nguyen Dinh Duy Linh <linh.nguyendinh.cit23@eiu.edu.vn>
+Date:   Wed Oct 8 19:43:25 2025 +0700
+
+    Feature: Add square root functionality
+
+commit 69e0b4419189b775edc5d5ffcb2e1ac2d9e522cc
+Author: Nguyen Dinh Duy Linh <linh.nguyendinh.cit23@eiu.edu.vn>
+Date:   Wed Oct 8 19:41:29 2025 +0700
+
+    Initial commit: Add base calculator project files
